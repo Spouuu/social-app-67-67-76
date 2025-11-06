@@ -1,0 +1,349 @@
+/* === RESET I BAZA === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffe6f2, #ffd6f9);
+  color: #4a004e;
+  min-height: 100vh;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: linear-gradient(90deg, #ff80b5, #ffb6d9);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.25);
+  border-bottom: 2px solid #ffb6d9;
+}
+
+.navbar h1 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #4a004e;
+  background-color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* === STRONY === */
+.page {
+  padding: 40px 60px;
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.2);
+  border: 2px solid #ffc2e2;
+}
+
+.page h2 {
+  color: #d63384;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* === FORMULARZE === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 2px solid #ffc2e2;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+  background-color: #fff0f8;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #ff80b5;
+  outline: none;
+  box-shadow: 0 0 5px #ff80b5;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* === BUTTONY === */
+button {
+  background: linear-gradient(90deg, #ff66b3, #ff99cc);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff4da6, #ff80b5);
+  transform: translateY(-2px);
+}
+/* === PROFIL UŻYTKOWNIKA === */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 14px;
+  border-radius: 30px;
+  box-shadow: 0 3px 8px rgba(255, 105, 180, 0.25);
+  transition: 0.3s;
+}
+
+.user-info:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.user-info p {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.profile-pic {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(255, 105, 180, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.5);
+}
+/* === STRONA TWORZENIA POSTA === */
+.create-post {
+  background: linear-gradient(145deg, #fff0f8, #ffe6f2);
+  border: 2px solid #ffc2e2;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.15);
+  transition: 0.3s;
+}
+
+.create-post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+}
+
+.create-form input,
+.create-form textarea {
+  background: #fff9fc;
+}
+
+.create-form input.error-input,
+.create-form textarea.error-input {
+  border-color: #ff80b5;
+  background: #ffe6f2;
+  box-shadow: 0 0 5px rgba(255, 128, 181, 0.4);
+}
+
+.error-message {
+  color: #d63384;
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-top: -8px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+/* === STRONA LOGOWANIA === */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  text-align: center;
+  background: linear-gradient(145deg, #fff0f8, #ffe6f2);
+  padding: 60px 40px;
+  border-radius: 20px;
+  border: 2px solid #ffc2e2;
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.15);
+  transition: 0.3s;
+}
+
+.login-page:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+}
+
+.login-page h2 {
+  color: #d63384;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.login-text {
+  font-size: 1rem;
+  color: #4a004e;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+/* === PRZYCISK GOOGLE === */
+.google-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(90deg, #ff66b3, #ff99cc);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 26px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+  transition: 0.3s ease;
+}
+
+.google-btn:hover {
+  background: linear-gradient(90deg, #ff4da6, #ff80b5);
+  transform: translateY(-2px);
+}
+
+.google-icon {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  padding: 3px;
+}
+/* === KARTA POSTA === */
+.post-card {
+  background: white;
+  border: 2px solid #ffc2e2;
+  border-radius: 20px;
+  padding: 25px 30px;
+  margin: 25px auto;
+  max-width: 800px;
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.15);
+  transition: all 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.25);
+}
+
+/* Nagłówek posta */
+.post-header {
+  border-bottom: 2px solid #ffe0f0;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+}
+
+.post-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #d63384;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Treść posta */
+.post-body {
+  color: #4a004e;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Stopka posta */
+.post-footer {
+  text-align: right;
+  font-weight: 600;
+  color: #ff4da6;
+  font-size: 0.95rem;
+}
+
+/* Drobne dopasowanie dla telefonów */
+@media (max-width: 768px) {
+  .post-card {
+    padding: 20px;
+  }
+
+  .post-title {
+    font-size: 1.3rem;
+  }
+}
+
+/* Animacja przycisku po wysłaniu */
+button[type="submit"]:active {
+  transform: scale(0.97);
+}
+
+/* Dla responsywności */
+@media (max-width: 768px) {
+  .user-info {
+    align-self: flex-end;
+  }
+}
+
+/* === RESPONSYWNOŚĆ === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .nav-links a {
+    padding: 10px 0;
+    width: 100%;
+    text-align: left;
+  }
+
+  .page {
+    padding: 25px;
+  }
+}
